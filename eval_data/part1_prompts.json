@@ -1,0 +1,17 @@
+[
+  {
+    "prompt": "What's on the lunch menu?"
+  },
+  {
+    "prompt": "What session is on at 13:30, and in which room?"
+  },
+  {
+    "prompt": "List the attendees who are Python beginners so I can help them during the workshop."
+  },
+  {
+    "prompt": "What time do the doors open?"
+  },
+  {
+    "prompt": "When is Alex speaking?"
+  }
+]
