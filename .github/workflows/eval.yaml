@@ -1,0 +1,21 @@
+name: eval
+
+on:
+  pull_request:
+  push:
+    branches: main
+
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    env:
+      MODAL_URL: ${{ vars.MODAL_URL }}             # step 3, Variables tab
+      WORKSHOP_TOKEN: ${{ secrets.WORKSHOP_TOKEN }}  # step 3, Secrets tab
+      EVAL_NUM_RUNS: "1"   # one run per case today: the model is shared. Real CI uses 3.
+    steps:
+      - uses: actions/checkout@v4        # get the code
+      - uses: actions/setup-python@v5    # install Python
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python -m pytest -m model -v
