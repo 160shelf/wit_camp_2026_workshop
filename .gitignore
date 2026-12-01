@@ -1,0 +1,23 @@
+.venv/
+.lock-venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+.DS_Store
+~$*
+
+# Local credentials (e.g. a mistyped ~/.config path)
+.config/
+
+# Claude Code agent worktrees
+.claude/
+
+# IDE settings
+.idea/
+
+# Generated slide decks: the HTML deck is the source; share exports outside git
+docs/deck/*.pptx
+
+# Node packages for docs/deck/build_pptx.js
+node_modules/
