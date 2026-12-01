@@ -1,0 +1,15 @@
+[tool.pytest.ini_options]
+pythonpath = ["."]
+asyncio_mode = "auto"
+# The regression gate needs a real model; run it with: pytest -m model
+# --show-capture=no and no:warnings keep the gate's log to its own report (ADK logs every judge
+# verdict and warns about experimental features).
+addopts = "-m 'not model' --show-capture=no -p no:warnings"
+markers = ["model: needs a model backend (see concierge_agent/backend.py)"]
+
+[tool.ruff]
+line-length = 100
+extend-exclude = ["notebooks"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]

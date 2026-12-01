@@ -1,0 +1,22 @@
+{
+  "event": {
+    "event_id": "AIPD-2026",
+    "title": "Agents in Practice Day",
+    "date": "2026-11-26",
+    "weekday": "Thursday",
+    "city": "Amsterdam",
+    "country": "Netherlands",
+    "timezone": "Europe/Amsterdam",
+    "utc_offset_on_event_day": "+01:00",
+    "language": "English",
+    "organiser": "Northbridge University of Applied Sciences, School of IT",
+    "venue_name": "Harbourlight Conference Centre",
+    "contact_email": "events@northbridge.example.org",
+    "expected_attendees": 32,
+    "note": "Synthetic data for a workshop exercise. All names and organisations are fictional."
+  },
+  "venue_summary": {
+    "name": "Harbourlight Conference Centre",
+    "address": "Voorbeeldkade 12, 1000 XX Amsterdam, Netherlands"
+  }
+}

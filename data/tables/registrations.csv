@@ -1,0 +1,33 @@
+attendee_id,full_name,email,programme,class_group,study_year,python_level,llm_experience,interests,dietary_requirements,accessibility_needs
+A001,Iris Varga,iris.varga@students.northbridge.example.org,BSc Network and Security,NS-3A,3,beginner,used chat assistants,MLOps;security and safety,none,none
+A002,Milan Bakker,milan.bakker@students.northbridge.example.org,BSc Data Science,DS-2A,2,beginner,built with LLM APIs,UX of AI products;data engineering,none,none
+A003,Eva Novak,eva.novak@students.northbridge.example.org,BSc Network and Security,NS-3A,3,intermediate,built with LLM APIs,UX of AI products;agent frameworks;robotics,none,none
+A004,Kofi Sato,kofi.sato@students.northbridge.example.org,BSc Network and Security,NS-3A,3,intermediate,used chat assistants,UX of AI products;data engineering,none,none
+A005,Zoe Yilmaz,zoe.yilmaz@students.northbridge.example.org,BSc Data Science,DS-2A,2,beginner,built with LLM APIs,data engineering,vegetarian,none
+A006,Leila Rossi,leila.rossi@students.northbridge.example.org,BSc Network and Security,NS-3A,3,intermediate,built with LLM APIs,MLOps;RAG and search;evaluation and testing,none,hearing loop
+A007,Koen Fischer,koen.fischer@students.northbridge.example.org,BSc Software Engineering,IT-3B,3,advanced,built with LLM APIs,agent frameworks;security and safety,halal,none
+A008,Selin Fischer,selin.fischer@students.northbridge.example.org,BSc Software Engineering,IT-3A,3,intermediate,built with LLM APIs,agent frameworks,none,hearing loop
+A009,Fenna Bos,fenna.bos@students.northbridge.example.org,BSc Software Engineering,IT-3B,3,intermediate,used chat assistants,data engineering,vegan,none
+A010,Ravi Okoro,ravi.okoro@students.northbridge.example.org,BSc Data Science,DS-2A,2,advanced,used chat assistants,RAG and search;security and safety,none,none
+A011,Mila Nguyen,mila.nguyen@students.northbridge.example.org,BSc Data Science,DS-2A,2,advanced,built with LLM APIs,UX of AI products;agent frameworks,vegetarian,none
+A012,Wout Yilmaz,wout.yilmaz@students.northbridge.example.org,BSc Data Science,DS-2A,2,beginner,used chat assistants,RAG and search,none,none
+A013,Nadia Meijer,nadia.meijer@students.northbridge.example.org,MSc Computer Science,MSC-1,1,intermediate,none,UX of AI products;data engineering;security and safety,vegetarian,none
+A014,Sem Mulder,sem.mulder@students.northbridge.example.org,MSc Computer Science,MSC-1,1,intermediate,used chat assistants,MLOps;robotics;security and safety,none,none
+A015,Daan Haddad,daan.haddad@students.northbridge.example.org,MSc Computer Science,MSC-1,1,intermediate,built with LLM APIs,data engineering;security and safety,none,none
+A016,Lina de Vries,lina.devries@students.northbridge.example.org,BSc Data Science,DS-2A,2,advanced,used chat assistants,MLOps;security and safety,vegan,none
+A017,Aisha Brouwer,aisha.brouwer@students.northbridge.example.org,MSc Computer Science,MSC-1,1,advanced,none,data engineering;security and safety,none,none
+A018,Noor Varga,noor.varga@students.northbridge.example.org,BSc Software Engineering,IT-3A,3,advanced,built with LLM APIs,RAG and search;security and safety,vegan,none
+A019,Yara Rossi,yara.rossi@students.northbridge.example.org,BSc Software Engineering,IT-3A,3,advanced,built with LLM APIs,MLOps;security and safety,vegan,none
+A020,Thijs Costa,thijs.costa@students.northbridge.example.org,BSc Software Engineering,IT-3A,3,intermediate,built with LLM APIs,RAG and search;data engineering;evaluation and testing,halal,none
+A021,Amara Osei,amara.osei@students.northbridge.example.org,BSc Software Engineering,IT-3B,3,intermediate,none,RAG and search;evaluation and testing,halal,none
+A022,Hana Vos,hana.vos@students.northbridge.example.org,BSc Data Science,DS-2A,2,beginner,none,UX of AI products;data engineering;security and safety,halal,none
+A023,Stijn Sato,stijn.sato@students.northbridge.example.org,BSc Network and Security,NS-3A,3,advanced,built agents,UX of AI products;data engineering,none,hearing loop
+A024,Pim Peters,pim.peters@students.northbridge.example.org,BSc Data Science,DS-2A,2,intermediate,used chat assistants,UX of AI products;robotics;security and safety,none,none
+A025,Jesse Bos,jesse.bos@students.northbridge.example.org,BSc Software Engineering,IT-3A,3,beginner,none,robotics;security and safety,none,none
+A026,Omar El Amrani,omar.elamrani@students.northbridge.example.org,BSc Software Engineering,IT-3B,3,beginner,used chat assistants,data engineering,halal,none
+A027,Sanne Okoro,sanne.okoro@students.northbridge.example.org,BSc Data Science,DS-2A,2,intermediate,used chat assistants,MLOps;data engineering;security and safety,none,none
+A028,Luca Mulder,luca.mulder@students.northbridge.example.org,BSc Software Engineering,IT-3A,3,intermediate,used chat assistants,MLOps,halal,none
+A029,Bram Dekker,bram.dekker@students.northbridge.example.org,BSc Software Engineering,IT-3B,3,intermediate,built agents,UX of AI products;data engineering;security and safety,vegetarian,none
+A030,Ruben Pereira,ruben.pereira@students.northbridge.example.org,BSc Software Engineering,IT-3A,3,advanced,used chat assistants,RAG and search;data engineering,none,none
+A031,Ines Costa,ines.costa@students.northbridge.example.org,BSc Network and Security,NS-3A,3,advanced,none,data engineering;robotics;security and safety,none,none
+A032,Tariq Sato,tariq.sato@students.northbridge.example.org,MSc Computer Science,MSC-1,1,advanced,built agents,agent frameworks;data engineering,none,none

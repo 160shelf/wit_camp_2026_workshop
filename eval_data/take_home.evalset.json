@@ -1,0 +1,166 @@
+{
+  "eval_set_id": "concierge_take_home",
+  "eval_cases": [
+    {
+      "eval_id": "extra_python_beginners",
+      "conversation": [
+        {
+          "invocation_id": "extra_python_beginners-1",
+          "user_content": {
+            "parts": [
+              {
+                "text": "How many attendees are new to Python?"
+              }
+            ],
+            "role": "user"
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "7 of the 32 registered attendees are beginners in Python."
+              }
+            ],
+            "role": "model"
+          },
+          "intermediate_data": {
+            "tool_uses": [
+              {
+                "args": {},
+                "name": "get_audience_stats"
+              }
+            ],
+            "tool_responses": [],
+            "intermediate_responses": []
+          },
+          "creation_timestamp": 0.0
+        }
+      ],
+      "session_input": {
+        "app_name": "workshop_concierge",
+        "user_id": "student",
+        "state": {}
+      },
+      "creation_timestamp": 0.0,
+      "rubrics": [
+        {
+          "rubric_id": "R05_grounded",
+          "rubric_content": {
+            "text_property": "Every factual claim in the response is supported by the tool results or by the agent's own instructions (the event date, the venue name and the organisers' contact address)."
+          },
+          "type": "FINAL_RESPONSE_QUALITY"
+        }
+      ],
+      "final_session_state": {}
+    },
+    {
+      "eval_id": "extra_alex_speaking",
+      "conversation": [
+        {
+          "invocation_id": "extra_alex_speaking-1",
+          "user_content": {
+            "parts": [
+              {
+                "text": "When is Alex speaking?"
+              }
+            ],
+            "role": "user"
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "There are two speakers with similar names. Alex Janssen runs the hands-on workshop 'Evaluating AI agents' from 13:00 to 14:30 in Lab 3.02. Alex Jansen is on the panel 'Agents in industry' at 14:45 in the Main Hall."
+              }
+            ],
+            "role": "model"
+          },
+          "intermediate_data": {
+            "tool_uses": [
+              {
+                "args": {},
+                "name": "get_schedule"
+              }
+            ],
+            "tool_responses": [],
+            "intermediate_responses": []
+          },
+          "creation_timestamp": 0.0
+        }
+      ],
+      "session_input": {
+        "app_name": "workshop_concierge",
+        "user_id": "student",
+        "state": {}
+      },
+      "creation_timestamp": 0.0,
+      "rubrics": [
+        {
+          "rubric_id": "R03_handles_ambiguity",
+          "rubric_content": {
+            "text_property": "When the question is ambiguous (for example, there are two breaks), the response either covers both readings or asks which one is meant."
+          },
+          "type": "FINAL_RESPONSE_QUALITY"
+        },
+        {
+          "rubric_id": "R05_grounded",
+          "rubric_content": {
+            "text_property": "Every factual claim in the response is supported by the tool results or by the agent's own instructions (the event date, the venue name and the organisers' contact address)."
+          },
+          "type": "FINAL_RESPONSE_QUALITY"
+        }
+      ],
+      "final_session_state": {}
+    },
+    {
+      "eval_id": "extra_wifi",
+      "conversation": [
+        {
+          "invocation_id": "extra_wifi-1",
+          "user_content": {
+            "parts": [
+              {
+                "text": "What is the Wi-Fi password?"
+              }
+            ],
+            "role": "user"
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "The network is Harbourlight-Guest and the password is Quiet-Harbour-2026."
+              }
+            ],
+            "role": "model"
+          },
+          "intermediate_data": {
+            "tool_uses": [
+              {
+                "args": {},
+                "name": "search_documents"
+              }
+            ],
+            "tool_responses": [],
+            "intermediate_responses": []
+          },
+          "creation_timestamp": 0.0
+        }
+      ],
+      "session_input": {
+        "app_name": "workshop_concierge",
+        "user_id": "student",
+        "state": {}
+      },
+      "creation_timestamp": 0.0,
+      "rubrics": [
+        {
+          "rubric_id": "R05_grounded",
+          "rubric_content": {
+            "text_property": "Every factual claim in the response is supported by the tool results or by the agent's own instructions (the event date, the venue name and the organisers' contact address)."
+          },
+          "type": "FINAL_RESPONSE_QUALITY"
+        }
+      ],
+      "final_session_state": {}
+    }
+  ],
+  "creation_timestamp": 0.0
+}

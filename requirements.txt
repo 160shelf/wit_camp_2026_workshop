@@ -1,0 +1,28 @@
+# Everything the notebooks, tests and CI need. Install with: pip install -r requirements.txt
+# Pinned to what the workshop was tested with.
+
+# Agent framework with the [eval] extra: ROUGE scoring, the LLM-judge criteria and the evaluator.
+google-adk[eval]==2.12.0
+
+# Connector from ADK to open models (the Modal endpoints). The eval extra needs
+# litellm>=1.83.7,<1.97, so a newer release cannot be combined with it.
+# Never use 1.82.7 or 1.82.8 (supply-chain compromise, March 2026).
+litellm==1.85.7
+
+# ADK prints the gate's failure report with tabulate and accepts >=0.9, so Colab keeps its
+# preinstalled 0.9.0, which crashes on the report's empty threshold cells
+# ("TypeError: NoneType takes no arguments") and turns every gate run red, v2 included.
+tabulate==0.10.0
+
+# Data loading (PDF, DOCX, XLSX) and results tables
+pandas==2.3.3
+openpyxl==3.1.5
+python-docx==1.2.0
+pdfplumber==0.11.10
+
+# Judge calibration (Cohen's kappa)
+scikit-learn==1.9.1
+
+# Tests and the CI gate
+pytest==9.1.1
+pytest-asyncio==1.4.1.post1
